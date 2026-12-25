@@ -1,0 +1,4 @@
+device,kappa,lambda,anneal_time_us,midpoint_tvd,neighbor_tvd,excluded
+Advantage2_system1,0.5,1.0,1500.0,0.5292260317460317,0.0021302380952380982,True
+Advantage2_system1,0.5,0.01,0.41,0.18450644841269842,0.006455436507936509,True
+Advantage_system6,0.5,1.0,1.0,0.7915106927710843,0.008842193775100399,True
